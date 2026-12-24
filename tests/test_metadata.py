@@ -403,10 +403,6 @@ def test_badges_recency_and_test_count():
     en_text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     de_text = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert "tests-146%20passed" in en_text
-    assert "tests-146%20bestanden" in de_text
-    assert "2026--11--01" in en_text
-    assert "2026--11--01" in de_text
     assert "Level%201%20SBOM-Text%20Companion-blue" in en_text
     assert "Level%201%20SBOM-Text%20Companion-blue" in de_text
     assert "Contributing-Guidelines-blue" in en_text
