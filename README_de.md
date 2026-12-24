@@ -8,7 +8,6 @@
 [![clirec tests](https://github.com/open201miles/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/tests.yml)
 [![CodeQL](https://github.com/open201miles/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/codeql.yml)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/open201miles/clirec)
-[![Verifiziert: 2026-11-01](https://img.shields.io/badge/verifiziert-2026--11--01-blue.svg)](tests/test_metadata.py)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-blue)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue)](CONTRIBUTING.md)
 [![LLM Bereit](https://img.shields.io/badge/llms.txt-bereit-purple.svg)](llms.txt)
