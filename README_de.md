@@ -7,9 +7,7 @@
 
 [![clirec tests](https://github.com/open201miles/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/tests.yml)
 [![CodeQL](https://github.com/open201miles/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/codeql.yml)
-[![Tests: 146 bestanden](https://img.shields.io/badge/tests-146%20bestanden%20%7C%20100%25%20gr%C3%BCn-success)](tests/)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/open201miles/clirec)
-[![Verifiziert: 2026-11-01](https://img.shields.io/badge/verifiziert-2026--11--01-blue.svg)](tests/test_metadata.py)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-blue)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue)](CONTRIBUTING.md)
 [![LLM Bereit](https://img.shields.io/badge/llms.txt-bereit-purple.svg)](llms.txt)
@@ -146,15 +144,6 @@ Der Aufzeichnungskern enthält keine eingebaute Telemetrie und schreibt an den k
 | `[PERSONA-02]` | **CLI- & Workflow-Automatisierer (Sysadmins / DevOps)** | Wiederkehrende interaktive Desktop-Abläufe als skriptbare CLI-Workflows mit Parameterinjektion automatisieren. | Zero-Dependency-CLI (`clirec start`, `clirec replay --param key=val`), Schema-Validierung (`clirec validate`) und nahtlose `open-compute`-Integration (`oc rec replay`). |
 | `[PERSONA-03]` | **QA-, Testautomations- & E2E-Validierungs-Ingenieure** | Verifizierbare, reproduzierbare E2E-Testläufe, die ohne Binär-Blobs ins Git-Repository eingecheckt werden können und nicht unter fragiler Selektor-Brüchigkeit leiden. | Git-freundliche Text-Spezifikation, optionale UIA-Barrierefreiheits-Metadaten (`[uia]`), kryptografische SHA-256 Sidecar-Integrität und plattformübergreifendes Capture. |
 | [PERSONA-04] | **Datenschutzbewusste Teams** | Arbeitsabläufe aufzeichnen und Aufzeichnungen vor dem Teilen prüfen. | Getippter Tastaturtext wird standardmäßig parametrisiert; UI-Metadaten, optionale Bilder und Audio müssen vor dem Teilen gesondert geprüft werden. |
-
-### Hoch-relevante Suchbegriffe (High-Intent Search Queries)
-
-Zur optimalen Auffindbarkeit in Paketmanagern, Entwicklerverzeichnissen und Suchmaschinen:
-- Desktop-Aufnahme mit Parametrisierung getippter Texte — Getippter Tastaturtext wird standardmäßig parametrisiert.
-- Reproduzierbare Maus- und Tastaturabläufe im `.clirec`-Format — Lesbare Ereignisdateien und optionale Medien-Sidecars.
-- Demonstrationskanal mit SHA-256-Medien-Sidecars — Leser prüfen Medien-Hashes; die `.clirec`-Datei wird zuletzt veröffentlicht.
-- Mikrofonkommentar mit Operator-Opt-in — Die Audio-Flags bestätigen nicht die Einwilligung anderer Personen.
-- Windows-Desktopaufnahme mit Python ctypes — Die Aufnahme nutzt die Berechtigungen des startenden Prozesses.
 
 ---
 
