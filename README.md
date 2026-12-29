@@ -7,9 +7,7 @@
 
 [![clirec tests](https://github.com/open201miles/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/tests.yml)
 [![CodeQL](https://github.com/open201miles/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/codeql.yml)
-[![Tests: 146 passed](https://img.shields.io/badge/tests-146%20passed%20%7C%20100%25%20green-success)](tests/)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/open201miles/clirec)
-[![Verified: 2026-11-01](https://img.shields.io/badge/verified-2026--11--01-blue.svg)](tests/test_metadata.py)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-blue)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue)](CONTRIBUTING.md)
 [![LLM Ready](https://img.shields.io/badge/llms.txt-ready-purple.svg)](llms.txt)
@@ -146,15 +144,6 @@ The recorder core has no built-in telemetry and writes to the configured filesys
 | `[PERSONA-02]` | **CLI & Workflow Automation Builders (Sysadmins / DevOps)** | Turn repetitive interactive desktop operations into scriptable CLI commands with parameter injection. | Zero-dependency core CLI (`clirec start`, `clirec replay --param key=val`), headless schema validation (`clirec validate`), and tight `open-compute` integration (`oc rec replay`). |
 | `[PERSONA-03]` | **QA, Test Automation & E2E Validation Engineers** | Verifiable, reproducible test demonstration runs that can be checked into Git without binary blob bloat or fragile UI selector breakage. | Git-friendly text spec, optional Windows UI Automation metadata probing (`[uia]`), cryptographic SHA-256 sidecar verification, and cross-platform capture. |
 | [PERSONA-04] | **Privacy-Conscious Teams** | Record workflow demonstrations that can be reviewed before sharing. | Typed keyboard text is parameterized by default; review UI metadata, optional frames, and audio for sensitive content before sharing. |
-
-### High-Intent Search Queries
-
-To facilitate discoverability across developer directories, package managers, and search engines:
-- desktop interaction recorder with typed-text parameterization — Typed keyboard text is parameterized by default.
-- reproducible mouse keyboard action trace `.clirec` format v2 — Readable event files and optional media sidecars.
-- agent-native demonstration channel with SHA-256 media sidecars — Readers validate media hashes; the `.clirec` manifest is published last.
-- opt-in microphone commentary recording — Audio flags record the operator's opt-in only.
-- Windows desktop capture with Python ctypes — Capture uses the permissions of the process that starts it.
 
 ---
 
